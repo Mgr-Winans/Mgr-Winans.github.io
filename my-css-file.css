@@ -1,0 +1,117 @@
+html {
+  
+  font-size: 24px;
+  font-family: 'Aldrich', sans-serif;
+}
+
+/*.NavBar {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+*/
+
+body {
+	width: 650px;
+	margin: 0 auto;
+	background-color: black;
+	padding: 0 20px 20px 20px;
+	border: 5px solid red;
+}
+
+hr {
+	border-color: rebeccapurple;
+}
+
+nav {
+	flex-direction: row;
+	display: block;
+	width: 650px;
+	background-color: rebeccapurple;
+	text-align: center;
+	margin: 0 auto;
+}
+
+.nav a {
+	margin: 5px 20px;
+	letter-spacing: 1px;
+	text-decoration: none;
+	font-size: 25px;
+	font-weight: bold;
+	
+}
+
+h1 {
+	color: red;
+	letter-spacing: 1px;
+	text-align: center;
+	text-shadow: 0px 0px 10px green;
+	
+}
+
+
+h2,
+h3 {
+	color: red;
+	letter-spacing: 1px;
+	text-shadow: 0px 0px 10px green;
+}
+
+/*
+h2 {
+	color: red;
+}
+
+h3 {
+	color: red;
+}
+*/
+
+p {
+	color: red;
+	line-height: 2;
+	letter-spacing: 1px;
+	text-shadow: 0px 0px 10px green;
+}
+
+a:link {
+	color: lime;
+	text-shadow: 0px 0px 10px red;
+}
+
+a:visited{
+	color: lime;
+	text-shadow: 0px 0px 10px red;
+}
+
+a:hover{
+	text-decoration: none;
+}
+
+
+.current{
+	color: yellow;
+	text-shadow: 0px 0px 10px red;
+}
+
+
+ul {
+	color: red;
+	letter-spacing: 1px;
+	list-style-type: "* ";
+
+/*
+	list-style-type: kannada;
+	list-style-type: georgian;
+  background: red;
+  padding: 10px;
+  border: 1px solid black;
+*/
+}
+
+li {
+	color: red;
+	letter-spacing: 1px;
+	margin-left: 20px;
+	text-shadow: 0px 0px 10px green;
+}

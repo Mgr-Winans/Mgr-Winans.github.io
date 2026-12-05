@@ -12,7 +12,7 @@ html {
 */
 
 body {
-	width: 650px;
+	width: 800px;
 	margin: 0 auto;
 	background-color: black;
 	padding: 0 20px 20px 20px;
@@ -71,7 +71,7 @@ p {
 	color: red;
 	line-height: 2;
 	letter-spacing: 1px;
-	text-shadow: 0px 0px 10px green;
+	/* text-shadow: 0px 0px 10px green;*/
 }
 
 a:link {
@@ -113,5 +113,5 @@ li {
 	color: red;
 	letter-spacing: 1px;
 	margin-left: 20px;
-	text-shadow: 0px 0px 10px green;
+	/*text-shadow: 0px 0px 10px green;*/
 }
